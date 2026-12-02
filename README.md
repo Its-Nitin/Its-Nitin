@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./banner.svg" alt="Nitin Kumar: Java Full Stack Engineer"/>
+  <a href="https://nitin-kumar.is-a.dev" target="_blank"><img width="100%" src="./banner.svg" alt="Nitin Kumar: Java Full Stack Engineer"/></a>
 </p>
 
 <p align="center">
