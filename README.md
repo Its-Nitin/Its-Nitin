@@ -3,8 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://nitin-kumar.is-a.dev" target="_blank">
   <a href="https://github.com/Its-Nitin">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=5%2B+years+shipping+enterprise+software;I+cut+API+response+times+by+35%25;I+build+multi-tenant+SSO+with+Keycloak;I+modernize+legacy+Spring+to+Spring+Boot;Open+to+full-time+roles+%26+freelance+work" alt="Typing intro"/>
+  </a>
   </a>
 </p>
 
